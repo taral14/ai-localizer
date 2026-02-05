@@ -1,8 +1,16 @@
 shared:
   input_dir: "./input"
   output_dir: "./output"
+
 google_translator:
-  project_id: ""
+  project_id: "home-assistant-430910"
   location: "global"
+
 ukrainian_tts:
   prompt_audio: "./voices/Марина Панас.wav"
+
+whisperx:
+  model_name: "large-v3"  # tiny, small, base, medium, large-v3
+  device: "cuda"  # cuda, cpu (auto-detect якщо null)
+  compute_type: "float16"  # float16 для cuda, int8 для cpu
+  batch_size: 16  # Зменшити якщо мало пам'яті

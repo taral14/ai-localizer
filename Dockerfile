@@ -16,4 +16,4 @@ RUN python -m pip install --no-cache-dir --upgrade pip && \
 COPY src/ ./src
 COPY voices/ ./voices
 
-ENTRYPOINT ["python", "-u", "src/app.py"]
+ENTRYPOINT ["python", "-u", "src/main.py"]

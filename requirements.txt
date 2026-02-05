@@ -17,3 +17,16 @@ einops_exts
 munch
 num2words
 onnxruntime
+
+# Залежності для перекладу відео
+moviepy>=1.0.3
+pydub>=0.25.1
+SpeechRecognition>=3.10.0
+google-cloud-translate
+dependency-injector
+typer
+tqdm
+yt-dlp>=2024.0.0
+
+# WhisperX для транскрибування з таймінгами
+whisperx

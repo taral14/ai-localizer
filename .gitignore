@@ -1,1 +1,263 @@
-/google-credentials.json
+# ============================================
+# Секрети і конфіденційна інформація
+# ============================================
+google-credentials.json
+*.key
+*.pem
+.env
+.env.local
+.env.*.local
+secrets/
+credentials/
+
+# ============================================
+# Python
+# ============================================
+# Virtual environments
+venv/
+env/
+ENV/
+.venv
+
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# Distribution / packaging
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# PyInstaller
+*.manifest
+*.spec
+
+# Unit test / coverage
+.pytest_cache/
+.coverage
+htmlcov/
+.tox/
+.nox/
+
+# ============================================
+# Медіа файли (великі!)
+# ============================================
+# Відео
+*.mp4
+*.avi
+*.mov
+*.mkv
+*.webm
+*.flv
+*.wmv
+*.m4v
+
+# Аудіо
+*.mp3
+*.wav
+*.m4a
+*.flac
+*.ogg
+*.aac
+*.wma
+
+# Винятки: дозволити голосові семпли у voices/
+!voices/**/*.wav
+!voices/**/*.mp3
+
+# ============================================
+# ML моделі (дуже великі!)
+# ============================================
+*.pth
+*.pt
+*.ckpt
+*.safetensors
+*.bin
+*.onnx
+*.onnx_data
+models/
+*.model
+*.pkl
+*.pickle
+
+# Винятки: ONNX моделі які потрібні для роботи
+# (розкоментуйте якщо потрібно зберігати певні моделі)
+# !onnx/specific_model.onnx
+
+# ============================================
+# Кеш і тимчасові файли
+# ============================================
+.cache/
+cache/
+tmp/
+temp/
+*.tmp
+*.temp
+*.log
+logs/
+
+# Huggingface cache
+.cache/huggingface/
+
+# Transformers cache
+transformers_cache/
+
+# Whisper cache
+whisper_cache/
+
+# ============================================
+# Output & Input (великі файли)
+# ============================================
+# Output директорія (перекладені відео/аудіо)
+output/
+!output/.gitkeep
+
+# Input файли (окрім прикладів)
+input/*.mp4
+input/*.mp3
+input/*.wav
+input/*.m4a
+
+# Зберігати текстові файли в input
+!input/**/*.txt
+!input/**/*.md
+
+# ============================================
+# IDE і редактори
+# ============================================
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+
+# VSCode
+.vscode/settings.json
+.vscode/launch.json
+.vscode/extensions.json
+
+# PyCharm
+.idea/
+*.iml
+*.iws
+
+# Sublime Text
+*.sublime-project
+*.sublime-workspace
+
+# Vim
+[._]*.s[a-v][a-z]
+[._]*.sw[a-p]
+[._]s[a-rt-v][a-z]
+[._]ss[a-gi-z]
+[._]sw[a-p]
+
+# ============================================
+# Docker
+# ============================================
+docker-compose.override.yml
+.docker/
+
+# ============================================
+# OS specific
+# ============================================
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+
+# Linux
+*~
+.directory
+.Trash-*
+
+# ============================================
+# Project specific
+# ============================================
+# Deprecated code
+src/deprecated/
+
+# pyvideotrans (завантажений сторонній проект)
+pyvideotrans/
+!pyvideotrans/.gitkeep
+
+# Тимчасові файли обробки відео
+*_temp.wav
+*_dubbed.wav
+*_translated.mp4
+*_translated.txt
+temp_chunk_*.wav
+temp_*.mp4
+temp_*.wav
+
+# Jupyter notebooks checkpoints
+.ipynb_checkpoints/
+
+# Documentation builds (якщо генеруєте)
+docs/_build/
+site/
+
+# ============================================
+# Винятки: Що ПОТРІБНО зберігати
+# ============================================
+# Конфігурація
+!src/config.yml
+!docker-compose.yml
+!Dockerfile
+!.dockerignore
+
+# Документація
+!*.md
+!README*
+!LICENSE
+
+# Requirements
+!requirements.txt
+!pyproject.toml
+!setup.py
+
+# Scripts
+!*.sh
+!*.bat
+!*.ps1
+
+# Source code
+!src/**/*.py
+!*.py
+
+# Голоси (приклади)
+!voices/
+!voices/**/*.wav
+
+# Приклади для README
+!examples/
+!examples/**/*
+
+# Gitkeep файли (щоб зберігати порожні папки)
+!.gitkeep
+!**/.gitkeep
